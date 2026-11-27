@@ -1,6 +1,7 @@
 # Clockify to Redmine Time Import
 
 Import time entries from Clockify into Redmine using the Redmine REST API.
+AI-assisted development.
 
 ## Scripts Overview
 
